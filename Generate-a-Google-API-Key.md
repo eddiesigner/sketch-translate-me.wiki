@@ -15,3 +15,17 @@ To create your application’s API key please go to the [Cloud Platform Console]
 ![](https://res.cloudinary.com/edev/image/upload/v1510951985/02_create-new-project_rt9gts.png)
 
 ![](https://res.cloudinary.com/edev/image/upload/v1510951985/03_create_project_j8mraz.png)
+
+### 2. With the new project selected, go to the hamburger menu to the left and visit API & Services
+
+![](https://res.cloudinary.com/edev/image/upload/v1510951985/04_api_and_services_uu7hkl.png)
+
+From Dashboard enable Google Translate API
+
+![](https://res.cloudinary.com/edev/image/upload/v1510951986/enable_google_translate_api_s7xqyt.png)
+
+Search for translate API and enable it
+
+![](https://res.cloudinary.com/edev/image/upload/v1510951986/search_translate_api_pfkogn.png)
+
+![](https://res.cloudinary.com/edev/image/upload/v1510951986/google_cloud_translation_api_mcarfw.png)
