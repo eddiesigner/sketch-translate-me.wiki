@@ -29,3 +29,15 @@ Search for translate API and enable it
 ![](https://res.cloudinary.com/edev/image/upload/v1510951986/search_translate_api_pfkogn.png)
 
 ![](https://res.cloudinary.com/edev/image/upload/v1510951986/google_cloud_translation_api_mcarfw.png)
+
+### 3. From the credentials interface create a new API Key.
+
+![](https://res.cloudinary.com/edev/image/upload/v1510951985/05_create_api_key_lekzpz.png)
+
+### 4. Copy your API Key for use in Translate.me
+
+![](https://res.cloudinary.com/edev/image/upload/v1510951985/07_api_keys_qpbysq.png)
+
+### 5. Add the API Key in Translate.me
+
+![](https://res.cloudinary.com/edev/image/upload/v1510951986/Screen_Shot_2017-11-17_at_9.51.41_PM_aempwc.png)
